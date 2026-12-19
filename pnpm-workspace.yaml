@@ -1,0 +1,8 @@
+allowBuilds:
+  esbuild: true
+engineStrict: true
+minimumReleaseAge: 1440
+minimumReleaseAgeIgnoreMissingTime: false
+permissions:
+  tsdown:
+    skills: false
